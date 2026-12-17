@@ -1,5 +1,7 @@
 # BCS Lovelace Medal
 
+> **Personal page, work in progress.** This is my personal research, not an official publication, and it isn't legal advice. It's unfinished and may contain errors, so please don't rely on it: always check the official sources. I welcome contact, feedback and corrections at [joel@joelparkerhenderson.com](mailto:joel@joelparkerhenderson.com).
+
 > Researched **16 December 2026** from the BCS Lovelace Medal web page, BCS's two nomination PDFs, its 2025 winners announcement, and the UK Government's Global Talent prize list. Back to [main README](../../README.md) · [digital technology](../../eligible-sectors/digital-technology/index.md).
 
 **Global Talent relevance:** the BCS Lovelace Medal is on the UK's list of prestigious prizes for **digital technology** (Appendix Global Talent: Prestigious Prizes, Table 5). A **named winner can apply for the Global Talent visa without an endorsement**.

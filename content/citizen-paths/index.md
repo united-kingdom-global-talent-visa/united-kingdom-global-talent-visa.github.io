@@ -1,5 +1,7 @@
 # From Global Talent to British citizenship
 
+> **Personal page, work in progress.** This is my personal research, not an official publication, and it isn't legal advice. It's unfinished and may contain errors, so please don't rely on it: always check the official sources. I welcome contact, feedback and corrections at [joel@joelparkerhenderson.com](mailto:joel@joelparkerhenderson.com).
+
 > Researched **17 December 2026** from primary sources (the Immigration Rules, the British Nationality Act 1981, the Home Office Guide AN and caseworker guidance, the fees table, GOV.UK guidance and the Earned Settlement government response). Settlement rules are being rewritten under "Earned Settlement", and the English level for settlement changes on 26 March 2027. Check the sources before acting; this isn't legal advice. Back to [main README](../README.md).
 
 This page is for Global Talent visa holders, and their partners and children, who want to become British citizens. It covers the 2 steps: settlement (indefinite leave to remain, or ILR), then naturalisation. It shows the earliest realistic dates for each route.

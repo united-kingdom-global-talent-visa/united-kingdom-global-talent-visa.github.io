@@ -1,5 +1,7 @@
 # Employer letter: Academia and research, Exceptional Talent
 
+> **Personal page, work in progress.** This is my personal research, not an official publication, and it isn't legal advice. It's unfinished and may contain errors, so please don't rely on it: always check the official sources. I welcome contact, feedback and corrections at [joel@joelparkerhenderson.com](mailto:joel@joelparkerhenderson.com).
+
 Advice on the **employer letter** for a Global Talent applicant in **science, engineering, humanities, social science or medicine** applying as **Exceptional Talent** (a leader). The endorsing bodies are the **Royal Society, British Academy, Royal Academy of Engineering (RAEng)** and **UK Research and Innovation (UKRI)**.
 
 For the other route, see [Exceptional Promise](../../exceptional-promise/letter-by-employer/index.md). For the overall field, see [Academia and research](../../index.md).

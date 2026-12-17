@@ -1,5 +1,7 @@
 # Home Office "Global Talent visa evaluation" (wave 1 report): summary and assessment
 
+> **Personal page, work in progress.** This is my personal research, not an official publication, and it isn't legal advice. It's unfinished and may contain errors, so please don't rely on it: always check the official sources. I welcome contact, feedback and corrections at [joel@joelparkerhenderson.com](mailto:joel@joelparkerhenderson.com).
+
 The only **official** research found on what applicants actually experienced. It covers **all fields**: academia, arts and culture, and digital technology.
 
 - **Report:** [Global Talent visa evaluation: exploring experiences of the Global Talent visa process – wave 1 report](https://www.gov.uk/government/publications/global-talent-visa-evaluation) ([PDF, 48 pages](https://assets.publishing.service.gov.uk/media/626a65078fa8f57a360f8b3b/Final_Global_Talent_evaluation_wave_1_report_-_for_publication.pdf))

@@ -1,5 +1,7 @@
 # Employer letter: Digital technology, Exceptional Talent (Tech Nation)
 
+> **Personal page, work in progress.** This is my personal research, not an official publication, and it isn't legal advice. It's unfinished and may contain errors, so please don't rely on it: always check the official sources. I welcome contact, feedback and corrections at [joel@joelparkerhenderson.com](mailto:joel@joelparkerhenderson.com).
+
 Advice on the **employer letter** for a Global Talent applicant in **digital technology** applying as **Exceptional Talent** (an established leader). The endorsing body is **Tech Nation**.
 
 For the other route, see [Exceptional Promise](../../exceptional-promise/letter-by-employer/index.md). For Tech Nation's full rules, see [Tech Nation's guide](../../tech-nation/index.md).

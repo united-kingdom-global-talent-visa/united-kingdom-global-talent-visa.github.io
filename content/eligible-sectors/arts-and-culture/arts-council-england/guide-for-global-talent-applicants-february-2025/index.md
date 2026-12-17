@@ -1,5 +1,7 @@
 # Arts Council England: Guide for Global Talent Visa Applicants (February 2025)
 
+> **Personal page, work in progress.** This is my personal research, not an official publication, and it isn't legal advice. It's unfinished and may contain errors, so please don't rely on it: always check the official sources. I welcome contact, feedback and corrections at [joel@joelparkerhenderson.com](mailto:joel@joelparkerhenderson.com).
+
 A summary of ACE's **41-page PDF guide**, version dated **20 February 2025**. This page covers what the [live guidance page](../index.md) doesn't: **proof of appearances**, the criteria for **film and TV (Pact)**, **fashion (BFC)** and **architecture (RIBA)**, **Endorsement Reviews**, and the lists of **supported and ineligible disciplines**.
 
 - **Source:** [Arts Council England: Guide for Global Talent Visa Applicants – Arts and Culture (Feb 2025)](https://www.artscouncil.org.uk/media/23321/download?attachment=)

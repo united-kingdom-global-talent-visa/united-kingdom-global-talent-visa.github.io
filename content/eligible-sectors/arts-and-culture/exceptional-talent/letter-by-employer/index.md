@@ -1,5 +1,7 @@
 # Employer letter: Arts and culture, Exceptional Talent
 
+> **Personal page, work in progress.** This is my personal research, not an official publication, and it isn't legal advice. It's unfinished and may contain errors, so please don't rely on it: always check the official sources. I welcome contact, feedback and corrections at [joel@joelparkerhenderson.com](mailto:joel@joelparkerhenderson.com).
+
 Advice on letters from **employers and organisations you've worked with**, for a Global Talent applicant in **arts and culture** applying as **Exceptional Talent** (a leader).
 
 **Arts Council England (ACE)** is the endorsing body. It refers film and television applicants to **Pact**, fashion to the **British Fashion Council**, architecture to **RIBA**, and design to the **Design Business Association**.

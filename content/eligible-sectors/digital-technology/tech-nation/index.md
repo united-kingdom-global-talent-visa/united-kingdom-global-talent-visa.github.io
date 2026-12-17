@@ -1,5 +1,7 @@
 # Tech Nation application guide: digital technology endorsement
 
+> **Personal page, work in progress.** This is my personal research, not an official publication, and it isn't legal advice. It's unfinished and may contain errors, so please don't rely on it: always check the official sources. I welcome contact, feedback and corrections at [joel@joelparkerhenderson.com](mailto:joel@joelparkerhenderson.com).
+
 > Researched **16 December 2026** from Tech Nation's own guide, *Tech Nation – Global Talent Visa Application Guide*, which says it was **last updated 27 February 2026**. I read the public page as rendered in a browser. The guide says it "is provided for information only and is not a substitute for the official Global Talent visa guidance", and that errors in it "cannot be used as evidence within an Endorsement Review". Always check against GOV.UK and the Immigration Rules (see [References](#references)). Back to [digital technology](../index.md) · [main README](../../../README.md).
 
 Tech Nation is "the official Home Office designated endorsing body" for digital technology. Its guide covers **stage 1 (endorsement) only**. For fees, switching, extensions, dependants, and the visa application (stage 2), it refers applicants to GOV.UK.

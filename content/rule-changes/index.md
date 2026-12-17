@@ -1,5 +1,7 @@
 # Rule changes: timeline and what is coming
 
+> **Personal page, work in progress.** This is my personal research, not an official publication, and it isn't legal advice. It's unfinished and may contain errors, so please don't rely on it: always check the official sources. I welcome contact, feedback and corrections at [joel@joelparkerhenderson.com](mailto:joel@joelparkerhenderson.com).
+
 > Researched **17 December 2026** from primary sources (statements of changes and their explanatory memoranda, Appendix Global Talent, Home Office fees tables, Home Office caseworker guidance, the Earned Settlement consultation and response, the Migration Advisory Committee's Talent Routes Review, and Budget 2026). The Immigration Rules change several times a year, and a big settlement reform is being phased in from 2027. Check the sources before acting; this isn't legal advice. Back to [main README](../README.md).
 
 This page is for anyone applying for, holding or advising on a Global Talent visa who needs to know what changed, when, and what is coming next. It lists every statement of changes since the route launched on **20 February 2020** that touched Global Talent, plus fees, the Immigration Health Surcharge, eVisas, Tech Nation's contract, and the 2025–26 policy papers. The forward look says, for each item, how far it has got and what it means for you now.

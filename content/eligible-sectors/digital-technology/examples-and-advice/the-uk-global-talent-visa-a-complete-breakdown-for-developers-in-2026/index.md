@@ -1,5 +1,7 @@
 # "The UK Global Talent Visa: A Complete Breakdown for Developers in 2026" by Asad: summary and assessment
 
+> **Personal page, work in progress.** This is my personal research, not an official publication, and it isn't legal advice. It's unfinished and may contain errors, so please don't rely on it: always check the official sources. I welcome contact, feedback and corrections at [joel@joelparkerhenderson.com](mailto:joel@joelparkerhenderson.com).
+
 A summary of a first-hand blog post about getting endorsed through the **digital technology** route as **Exceptional Talent**, with its advice checked against primary sources.
 
 - **Post:** [The UK Global Talent Visa: A Complete Breakdown for Developers in 2026](https://dev.to/asad1/the-uk-global-talent-visa-a-complete-breakdown-for-developers-in-2026-5a0e)

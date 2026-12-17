@@ -1,5 +1,7 @@
 # BCS Lovelace Medal: preparing a nomination
 
+> **Personal page, work in progress.** This is my personal research, not an official publication, and it isn't legal advice. It's unfinished and may contain errors, so please don't rely on it: always check the official sources. I welcome contact, feedback and corrections at [joel@joelparkerhenderson.com](mailto:joel@joelparkerhenderson.com).
+
 > Researched **16 December 2026** from BCS's PDF *BCS Lovelace Medal: Preparing a Nomination* (3 pages; created 19 October 2026; server last-modified 19 October 2026). This is the **offline drafting copy** of the nomination form. You draft answers in it, then paste them into the online form. This page summarises it, quoting briefly. Back to [BCS Lovelace Medal](../index.md) · [Guide to nominating](../guide-to-nominating/index.md) · [main README](../../../README.md).
 
 ## How submission works

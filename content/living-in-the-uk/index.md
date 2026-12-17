@@ -1,5 +1,7 @@
 # After you arrive: living and working on Global Talent
 
+> **Personal page, work in progress.** This is my personal research, not an official publication, and it isn't legal advice. It's unfinished and may contain errors, so please don't rely on it: always check the official sources. I welcome contact, feedback and corrections at [joel@joelparkerhenderson.com](mailto:joel@joelparkerhenderson.com).
+
 > Researched **17 December 2026** from primary sources (Immigration Rules on GOV.UK, Home Office caseworker guidance, GOV.UK and HMRC guidance, NHS, and legislation.gov.uk). Status documents, right to work checks and the tax rules for newcomers have all changed since 2024, and more Home Office changes are due in 2027. Check the sources before acting; this isn't legal advice. Back to [main README](../README.md).
 
 This page is for people who already hold a Global Talent visa, or are about to land with one. It covers the practical side: proving your status, getting set up, what work and study you can do, how travel affects settlement, the records to keep, extensions, and the basics of UK tax for newcomers. For fees and timings, see [costs and timelines](../costs-and-timelines/index.md). For routes and fields, see [endorsement routes](../endorsement-routes/index.md) and [eligible sectors](../eligible-sectors/index.md).

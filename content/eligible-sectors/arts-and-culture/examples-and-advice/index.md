@@ -1,5 +1,7 @@
 # Examples and advice: Arts and culture
 
+> **Personal page, work in progress.** This is my personal research, not an official publication, and it isn't legal advice. It's unfinished and may contain errors, so please don't rely on it: always check the official sources. I welcome contact, feedback and corrections at [joel@joelparkerhenderson.com](mailto:joel@joelparkerhenderson.com).
+
 Case studies and guides about applications to **Arts Council England (ACE)** and its partner bodies: Pact (film and television), the British Fashion Council, RIBA and the Design Business Association. Each source has a note on how reliable it is.
 
 **No first-hand blog posts by successful arts applicants were found.** The closest material is **law-firm case studies**, which are anonymised and written to promote the firm. **ACE's own guidance** is summarised on [its own page](../arts-council-england/index.md).

@@ -1,5 +1,7 @@
 # University of Bristol: "Global Talent Visa: Peer Review Route – Exceptional Promise": summary and assessment
 
+> **Personal page, work in progress.** This is my personal research, not an official publication, and it isn't legal advice. It's unfinished and may contain errors, so please don't rely on it: always check the official sources. I welcome contact, feedback and corrections at [joel@joelparkerhenderson.com](mailto:joel@joelparkerhenderson.com).
+
 A university HR guide to the **peer review** route as **Exceptional Promise**, notable for **tips from staff who applied successfully**.
 
 - **Guide:** [Global Talent Visa: Peer Review Route – Exceptional Promise](https://www.bristol.ac.uk/media-library/sites/hr/documents/resourcing/GLOBAL%20TALENT%20VISA%20-%20Peer%20Review%20support%20v3.pdf) (5 pages, "v3")

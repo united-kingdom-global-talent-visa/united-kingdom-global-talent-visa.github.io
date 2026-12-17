@@ -1,5 +1,7 @@
 # Exceptional Talent
 
+> **Personal page, work in progress.** This is my personal research, not an official publication, and it isn't legal advice. It's unfinished and may contain errors, so please don't rely on it: always check the official sources. I welcome contact, feedback and corrections at [joel@joelparkerhenderson.com](mailto:joel@joelparkerhenderson.com).
+
 > Researched **16 December 2026** from primary sources (GOV.UK, the Immigration Rules, and Home Office publications). UK immigration rules change often, so check the linked sources before acting. This isn't legal advice. Back to [main README](../../README.md).
 
 **Exceptional Talent** is for applicants who are **already recognised as leaders** in their field. Prize-route applicants are also treated as Exceptional Talent.

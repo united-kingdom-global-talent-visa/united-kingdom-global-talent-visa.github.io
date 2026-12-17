@@ -1,5 +1,7 @@
 # "How I Got the UK Global Talent Visa as a Software Engineer (2026 Update)" by Kyle Redelinghuys: summary and assessment
 
+> **Personal page, work in progress.** This is my personal research, not an official publication, and it isn't legal advice. It's unfinished and may contain errors, so please don't rely on it: always check the official sources. I welcome contact, feedback and corrections at [joel@joelparkerhenderson.com](mailto:joel@joelparkerhenderson.com).
+
 A summary of a first-hand blog post about getting endorsed through the **digital technology** route, with each factual claim checked against primary sources.
 
 - **Post:** [How I Got the UK Global Talent Visa as a Software Engineer (2026 Update)](https://www.ksred.com/how-i-got-the-uk-global-talent-visa-as-a-software-engineer-2026-update/)

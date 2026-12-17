@@ -1,5 +1,7 @@
 # The prestigious prizes route
 
+> **Personal page, work in progress.** This is my personal research, not an official publication, and it isn't legal advice. It's unfinished and may contain errors, so please don't rely on it: always check the official sources. I welcome contact, feedback and corrections at [joel@joelparkerhenderson.com](mailto:joel@joelparkerhenderson.com).
+
 > Researched **17 December 2026** from primary sources (Appendix Global Talent, Appendix Global Talent: Prestigious Prizes, the GOV.UK Global Talent guide, Global Talent caseworker guidance v20.0, statements of changes HC 733, HC 1333 and HC 259, the MAC Review of Talent Routes, and the Earned Settlement government response). The prize list is changed by statements of changes, usually without much notice, so check the current list on the day you apply. Check the sources before acting; this isn't legal advice. Back to [main README](../README.md).
 
 This page is for people who have personally won a major international prize and want to know if they can skip the endorsement stage. It also helps people deciding whether to wait for a prize or apply for an endorsement now.

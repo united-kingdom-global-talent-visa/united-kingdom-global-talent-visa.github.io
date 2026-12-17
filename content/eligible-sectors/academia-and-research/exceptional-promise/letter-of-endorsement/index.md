@@ -1,5 +1,7 @@
 # Letters of endorsement: Academia and research, Exceptional Promise
 
+> **Personal page, work in progress.** This is my personal research, not an official publication, and it isn't legal advice. It's unfinished and may contain errors, so please don't rely on it: always check the official sources. I welcome contact, feedback and corrections at [joel@joelparkerhenderson.com](mailto:joel@joelparkerhenderson.com).
+
 Advice on the **recommendation letters** for a Global Talent applicant in **science, engineering, humanities, social science or medicine** applying as **Exceptional Promise** (a potential leader). The endorsing bodies are the **Royal Society, British Academy, Royal Academy of Engineering (RAEng)** and **UKRI**.
 
 > **About the name.** The Immigration Rules and GOV.UK call these **letters of recommendation**. The endorsing bodies call them the "letter of personal recommendation" and, for Talent, the "letter of objective assessment". Don't confuse them with the **endorsement letter** the endorsing body sends you when your application is approved, which you then use for the visa stage.

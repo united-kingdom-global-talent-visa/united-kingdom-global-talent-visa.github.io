@@ -1,5 +1,7 @@
 # Refusals, endorsement reviews and appeals
 
+> **Personal page, work in progress.** This is my personal research, not an official publication, and it isn't legal advice. It's unfinished and may contain errors, so please don't rely on it: always check the official sources. I welcome contact, feedback and corrections at [joel@joelparkerhenderson.com](mailto:joel@joelparkerhenderson.com).
+
 > Researched **17 December 2026** from primary sources (GOV.UK guidance, Appendix Global Talent, Appendix Administrative Review, Part Suitability, Appendix ETA, the Global Talent caseworker guidance v20.0, the endorsement review form and guidance, legislation.gov.uk, and Upper Tribunal decisions). Refusal and review rules change with each statement of changes, and HC 791 already amends Part Suitability from 4 January 2027. Check the sources before acting; this isn't legal advice. Back to [main README](../README.md).
 
 This page is for anyone whose Global Talent application has been refused, or who wants to know the risks before applying. It covers stage 1 (endorsement), stage 2 (the visa), extensions and settlement, refusals on suitability grounds, cancellation of Global Talent permission, and what a refusal means for later applications.

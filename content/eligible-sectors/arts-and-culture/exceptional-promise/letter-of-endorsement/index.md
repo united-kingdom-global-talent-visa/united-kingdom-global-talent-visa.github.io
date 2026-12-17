@@ -1,5 +1,7 @@
 # Letters of endorsement: Arts and culture, Exceptional Promise
 
+> **Personal page, work in progress.** This is my personal research, not an official publication, and it isn't legal advice. It's unfinished and may contain errors, so please don't rely on it: always check the official sources. I welcome contact, feedback and corrections at [joel@joelparkerhenderson.com](mailto:joel@joelparkerhenderson.com).
+
 Advice on the **3 required letters** for a Global Talent applicant in **arts and culture** applying as **Exceptional Promise** (a potential leader). The endorsing body is **Arts Council England (ACE)**. Applications in some disciplines are assessed by its partner bodies: **Pact** (film and television), the **British Fashion Council** (fashion), **RIBA** (architecture) and the **Design Business Association** (design).
 
 > **About the name.** The Immigration Rules and GOV.UK call these **letters of recommendation**. Pact also calls them "letters of endorsement", and GOV.UK uses "letters of support" in places. Don't confuse them with the **endorsement letter** the endorsing body sends you when your application is approved, which you then use for the visa stage.

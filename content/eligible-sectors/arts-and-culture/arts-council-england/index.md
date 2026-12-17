@@ -1,5 +1,7 @@
 # Arts Council England: Global Talent visa guidance
 
+> **Personal page, work in progress.** This is my personal research, not an official publication, and it isn't legal advice. It's unfinished and may contain errors, so please don't rely on it: always check the official sources. I welcome contact, feedback and corrections at [joel@joelparkerhenderson.com](mailto:joel@joelparkerhenderson.com).
+
 A structured summary of **Arts Council England's (ACE) own guidance** for arts and culture applicants: combined arts, dance, literature, music, theatre and visual arts. ACE's requirements are **stricter and more detailed** than GOV.UK's and the Immigration Rules.
 
 - **Source:** [Arts Council England: Global Talent Visa guidance](https://www.artscouncil.org.uk/global-talent-visa/global-talent-visa-guidance)

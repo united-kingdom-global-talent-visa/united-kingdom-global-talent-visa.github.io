@@ -1,5 +1,7 @@
 # Examples and advice: Digital technology, Exceptional Talent
 
+> **Personal page, work in progress.** This is my personal research, not an official publication, and it isn't legal advice. It's unfinished and may contain errors, so please don't rely on it: always check the official sources. I welcome contact, feedback and corrections at [joel@joelparkerhenderson.com](mailto:joel@joelparkerhenderson.com).
+
 Real accounts, a tribunal decision, and advice from law firms and consultancies about the **digital technology** route as **Exceptional Talent**, with notes on how reliable each source is.
 
 No complete, real application seems to have been published, which is unsurprising since applications contain private letters and documents. These are the closest things available.

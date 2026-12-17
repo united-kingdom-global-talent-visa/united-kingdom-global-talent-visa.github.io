@@ -1,5 +1,7 @@
 # Letters of endorsement: Digital technology, Exceptional Talent (Tech Nation)
 
+> **Personal page, work in progress.** This is my personal research, not an official publication, and it isn't legal advice. It's unfinished and may contain errors, so please don't rely on it: always check the official sources. I welcome contact, feedback and corrections at [joel@joelparkerhenderson.com](mailto:joel@joelparkerhenderson.com).
+
 Advice on the **3 required letters** for a Global Talent applicant in **digital technology** applying as **Exceptional Talent** (an established leader).
 
 > **About the name.** The Immigration Rules and GOV.UK call these **letters of recommendation**. Tech Nation and others also call them "letters of endorsement" or "letters of support". Don't confuse them with the **endorsement letter** the endorsing body sends you when your application is approved, which you then use for the visa stage.

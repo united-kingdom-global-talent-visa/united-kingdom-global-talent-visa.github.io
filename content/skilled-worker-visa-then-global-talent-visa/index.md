@@ -1,5 +1,7 @@
 # Skilled Worker visa, then Global Talent visa
 
+> **Personal page, work in progress.** This is my personal research, not an official publication, and it isn't legal advice. It's unfinished and may contain errors, so please don't rely on it: always check the official sources. I welcome contact, feedback and corrections at [joel@joelparkerhenderson.com](mailto:joel@joelparkerhenderson.com).
+
 > Researched **16 December 2026** from primary sources (Immigration Rules, statements of changes, GOV.UK guidance, and the Earned Settlement government response). Rules here are changing fast. The Skilled Worker settlement changes in HC 791 take effect on **27 January 2027**. Check the sources before acting; this isn't legal advice. Back to [main README](../README.md).
 
 This page is for someone **already in the UK on a Skilled Worker visa** who is considering **switching to the Global Talent visa**.

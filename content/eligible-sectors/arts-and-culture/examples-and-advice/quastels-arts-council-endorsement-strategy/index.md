@@ -1,5 +1,7 @@
 # Quastels: "Global Talent Visa for Arts: How Arts Council Endorsement Applications are Won": summary and assessment
 
+> **Personal page, work in progress.** This is my personal research, not an official publication, and it isn't legal advice. It's unfinished and may contain errors, so please don't rely on it: always check the official sources. I welcome contact, feedback and corrections at [joel@joelparkerhenderson.com](mailto:joel@joelparkerhenderson.com).
+
 A strategy article by an immigration solicitor on how to present an **Arts Council England** application.
 
 - **Article:** [Global Talent Visa for Arts: How Arts Council Endorsement Applications Succeed](https://www.quastels.com/global-talent-visa-arts-uk/)

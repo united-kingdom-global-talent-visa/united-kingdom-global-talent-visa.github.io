@@ -1,5 +1,7 @@
 # Family members (dependants) on the Global Talent visa
 
+> **Personal page, work in progress.** This is my personal research, not an official publication, and it isn't legal advice. It's unfinished and may contain errors, so please don't rely on it: always check the official sources. I welcome contact, feedback and corrections at [joel@joelparkerhenderson.com](mailto:joel@joelparkerhenderson.com).
+
 > Researched **17 December 2026** from primary sources (Immigration Rules on GOV.UK, GOV.UK guidance, Home Office caseworker guidance, the fees table, the Earned Settlement government response, HC 791 and the MAC Talent Routes Review). Settlement rules are being rebuilt under Earned Settlement, and the dependant rules could change with little notice. Check the sources before acting; this isn't legal advice. Back to [main README](../README.md).
 
 This page is for Global Talent applicants who want to bring a partner or children, and for partners and children already in the UK. It covers who counts as a dependant, how and when to apply, what it costs, what dependants can do, and how and when they can settle.

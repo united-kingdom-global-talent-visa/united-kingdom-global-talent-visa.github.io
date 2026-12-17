@@ -1,5 +1,7 @@
 # United Kingdom Global Talent Visa
 
+> **Personal page, work in progress.** This is my personal research, not an official publication, and it isn't legal advice. It's unfinished and may contain errors, so please don't rely on it: always check the official sources. I welcome contact, feedback and corrections at [joel@joelparkerhenderson.com](mailto:joel@joelparkerhenderson.com).
+
 A guide and checklist for people applying for the UK **Global Talent visa** in any field or pathway, and for anyone helping them: partners, mentors, recommenders, employers, HR teams and advisers. The fields are **academia and research**, **arts and culture**, **digital technology**, and the **prize route**.
 
 > **Researched 16–17 December 2026 from current primary sources:** GOV.UK, the Immigration Rules, Home Office caseworker guidance, statements of changes, and the endorsing bodies' own guidance. UK immigration law changes several times a year. **Check every figure and rule against the linked sources before acting.** This is not legal advice. If your history is complicated (refusals, overstays, criminal records, unusual absences), use a regulated immigration adviser or solicitor.

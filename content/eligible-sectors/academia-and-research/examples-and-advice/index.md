@@ -1,5 +1,7 @@
 # Examples and advice: Academia and research
 
+> **Personal page, work in progress.** This is my personal research, not an official publication, and it isn't legal advice. It's unfinished and may contain errors, so please don't rely on it: always check the official sources. I welcome contact, feedback and corrections at [joel@joelparkerhenderson.com](mailto:joel@joelparkerhenderson.com).
+
 Guides and tips from people who have applied through the **science, engineering, humanities, social science and medicine** routes (Royal Society, British Academy, RAEng, UKRI), with notes on how reliable each source is.
 
 **Unlike digital technology, no first-hand blog posts were found.** Researchers rarely write up their applications publicly. The best practical material comes from **university HR guides**, which collect tips from staff who applied successfully.
