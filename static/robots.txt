@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://united-kingdom-global-talent-visa.github.io/sitemap.xml

@@ -1,0 +1,6 @@
+onlyBuiltDependencies:
+  - esbuild
+allowBuilds:
+  esbuild: true
+minimumReleaseAgeExclude:
+  - '@lilydesignsystem/themes@0.3.1'
